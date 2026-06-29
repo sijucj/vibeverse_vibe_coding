@@ -1,0 +1,10 @@
+- [architecture-decisions](memory/architecture-decisions.md) — Key design choices and their rationales.
+- [known-issues](memory/known-issues.md) — List of bugs, work‑arounds, and status.
+- [glossary](memory/glossary.md) — Terminology used across the project.
+- [env-setup](memory/env-setup.md) — Environment variables, dev‑setup steps, and secrets placeholders.
+- [real-time-communication](memory/real-time-communication.md) — Guidelines for live‑update features.
+- [ui-guidelines](memory/ui-guidelines.md) — Styling and component conventions.
+- [dependencies](memory/dependencies.md) — Core libraries with version constraints.
+- [ci-pipeline](memory/ci-pipeline.md) — CI workflow overview.
+- [faq](memory/faq.md) — Answers to common newcomer questions.
+- [backlog](tasks/backlog.md) — High‑level backlog of future work items.
